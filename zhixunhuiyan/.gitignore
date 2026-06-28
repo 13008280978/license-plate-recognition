@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+.gradio/
+data/outputs/*
+!data/outputs/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/weights/*
+!data/weights/.gitkeep

@@ -1,0 +1,5 @@
+{
+  "name": "restricted_zone_demo",
+  "polygon": [[120, 120], [520, 120], [520, 420], [120, 420]],
+  "monitored_categories": ["person", "animal"]
+}
